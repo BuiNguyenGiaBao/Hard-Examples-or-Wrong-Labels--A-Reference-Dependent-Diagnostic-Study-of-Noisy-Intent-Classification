@@ -1,0 +1,39 @@
+% Included by main.tex. The reference branch uses the original labels.
+\begin{tikzpicture}[
+  x=1pt,y=1pt,font=\sffamily\small,
+  box/.style={align=center,rounded corners=2pt,inner xsep=1.5pt,
+    inner ysep=2pt,outer sep=.3pt,minimum height=28pt,line width=.55pt},
+  ref/.style={box,draw=indigo!75,fill=indigo!6},
+  obs/.style={box,draw=temporal!80,fill=temporal!6},
+  resultbox/.style={box,draw=semantic!85,fill=semantic!6},
+  pathline/.style={-{Stealth[length=3.7pt,width=3.5pt]},draw=black!76,line width=.65pt},
+  lab/.style={font=\sffamily\scriptsize,inner sep=1pt,fill=white}]
+\node[ref,minimum width=100pt] (ref) at (50,0)
+  {\textbf{Reference on $y$}\\BERT, SVM or kNN};
+\node[ref,minimum width=99pt] (groups) at (175,0)
+  {\textbf{Evaluation groups}\\$M$ changed, $H/O$ kept};
+\node[obs,minimum width=100pt] (noise) at (50,-42)
+  {\textbf{Corrupt labels}\\Sym., asym., ID};
+\node[obs,minimum width=99pt] (scores) at (175,-42)
+  {\textbf{Suspicion scores}\\T, S, TSD, $K_{10}$};
+\node[resultbox,minimum width=98pt,minimum height=70pt] (rank) at (295,-21)
+  {\textbf{Review}\\[2pt]$M/H$, $M/C$ AUROC\\[2pt]Review at 10\%, 20\%\\Flags at 80\% recall};
+\node[box,draw=black!50,fill=black!3,minimum width=100pt] (base) at (50,-84)
+  {\textbf{Uniform weights}\\CE, 5 epochs};
+\node[box,draw=black!50,fill=black!3,minimum width=99pt] (weighted) at (175,-84)
+  {\textbf{Fixed weights}\\3 CE + 2 weighted};
+\node[resultbox,minimum width=98pt] (test) at (295,-84)
+  {\textbf{Classification}\\Test macro-F1};
+\draw[pathline] (ref) -- (groups);
+\draw[pathline,dashed,draw=indigo] (ref.south) --node[lab,right]{ID only} (noise.north);
+\draw[pathline] (noise.east) --node[lab,below]{$\tilde y$} (scores.west);
+\fill[black!76] (112.8,-42) circle (1.05pt);
+\draw[pathline] (112.8,-42) |- ([yshift=-7pt]groups.west);
+\node[lab] at (112.8,-21) {$M$};
+\draw[pathline] (groups.east) -- (groups.east -| rank.west);
+\draw[pathline] (scores.east) -- (scores.east -| rank.west);
+\draw[pathline] (noise.south) -- (base.north);
+\draw[pathline] (scores.south) -- (weighted.north);
+\draw[pathline] (weighted.east) -- (test.west);
+\draw[pathline] (base.south) -- ++(0,-7) -| (test.south);
+\end{tikzpicture}

@@ -1,0 +1,56 @@
+{
+  "primary": {
+    "banking77": {
+      "reference_seed": 42,
+      "reference_epochs": 3,
+      "hard_clean_quantile": 0.8,
+      "difficulty_threshold": 0.734940767288208,
+      "require_positive_slope": true,
+      "fallback_used": false,
+      "hard_clean_count": 1929,
+      "train_count": 10003,
+      "note": "hard_clean_mask is an operational benchmark subset defined from clean-reference dynamics; it is not independently human-adjudicated ground truth."
+    },
+    "clinc150": {
+      "reference_seed": 42,
+      "reference_epochs": 3,
+      "hard_clean_quantile": 0.8,
+      "difficulty_threshold": 0.6743872165679932,
+      "require_positive_slope": true,
+      "fallback_used": false,
+      "hard_clean_count": 2976,
+      "train_count": 14998,
+      "note": "hard_clean_mask is an operational benchmark subset defined from clean-reference dynamics; it is not independently human-adjudicated ground truth."
+    }
+  },
+  "refit_configuration": {
+    "train": {
+      "model_name": "bert-base-uncased",
+      "max_length": 128,
+      "batch_size": 2,
+      "eval_batch_size": 4,
+      "grad_accum_steps": 8,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "adam_epsilon": 1e-08,
+      "warmup_ratio": 0.06,
+      "max_grad_norm": 1.0,
+      "use_fp16": false,
+      "device": "auto",
+      "cpu_threads": 2,
+      "reference_epochs": 3,
+      "warmup_epochs": 3,
+      "continuation_epochs": 2,
+      "total_epochs": 5,
+      "hard_quantile": 0.8
+    },
+    "seeds": [
+      42,
+      52,
+      62
+    ],
+    "distilbert_model": "distilbert/distilbert-base-uncased",
+    "distilbert_seed": 52,
+    "provenance": "Archived job definitions. The individual weights and execution logs for these reference models are outside the replay."
+  }
+}

@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
-*.pyc
-output/
-reruns/
-state.db
-.env
+*.py[cod]
+rebuilt/
+.DS_Store
+Thumbs.db
