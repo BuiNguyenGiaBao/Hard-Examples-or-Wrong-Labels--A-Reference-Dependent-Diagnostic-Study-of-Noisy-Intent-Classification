@@ -1,0 +1,9 @@
+{
+  "source": "clinc/oos-eval data/data_full.json (in scope)",
+  "equivalent_rule": "Remove exact text overlap with test from train, stable sort by intent name, assign alphabetical IDs.",
+  "verified_rows": true,
+  "source_train": 15000,
+  "reconstructed_train": 14998,
+  "original_preprocessing_intent": "unknown",
+  "val_duplicates_with_train": 3
+}

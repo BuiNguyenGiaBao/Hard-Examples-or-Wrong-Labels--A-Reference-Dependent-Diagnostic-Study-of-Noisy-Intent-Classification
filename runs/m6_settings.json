@@ -1,0 +1,36 @@
+{
+  "precision": "fp16_amp",
+  "batch_size": 16,
+  "eval_batch": 64,
+  "clip": 1.0,
+  "lr": 2e-05,
+  "warmup_ratio": 0.06,
+  "weight_decay": 0.01,
+  "elr_beta": 0.7,
+  "elr_lambda": 3.0,
+  "patience": 2,
+  "gce_q": 0.7,
+  "semantic_floor": 0.05,
+  "semantic_start": 4,
+  "model_id": "bert-base-uncased:311f8264e355ac8b8365d4d1157a8bf7cbbaa73ccb5640b46cdca89ca008f740",
+  "test_cpu": false,
+  "source": {
+    "worker.py": "79f117c86dbeb96d36e5cfe114e86df642922364b231c43ae845af5fe691a085",
+    "clinc150.npz": "f3dd8ba9bfa74ab6d465018e30552e35ab4f28e57f31dc4a602e185fb045461a",
+    "banking77.npz": "f879fb9e071e9bbcce0e877686e3a93530b81ab8821b8aea8dfb217c7ba87c92",
+    "banking77_ref.npz": "316ce46872bc8737ad973412524dcb681b80522f827ad80e536f5f36f116bb9c",
+    "clinc150_ref.npz": "bf4ce2697ff8d38a6fddb90072c880b1e557156e714ca06c4318626754338bc1",
+    "banking77.json": "b89690b58752cb03d31a2373af5a939f2158b03673d5fec31bfc36244c69649e",
+    "clinc150.json": "4c67ce6aba462eb1781805de337934529fe51a33af6021d7d0e616ec4084f2a5"
+  },
+  "version": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.46.3",
+    "tokenizers": "0.20.3",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3"
+  },
+  "signature": "5fa6646215d3ff248b24912979ad948fb56dfbebdc84f600231ca887bf163217"
+}

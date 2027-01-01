@@ -1,0 +1,8 @@
+﻿dataset,noise,rate,seed,row_id,original,recomputed
+banking77,symmetric,0.2,42,1288,0.8036333,0.7064878
+banking77,instance,0.4,42,8543,0.59825814,0.6949062
+banking77,instance,0.4,52,1716,0.0,0.0073407567
+banking77,instance,0.2,62,8543,0.68931043,0.5926624
+banking77,instance,0.4,62,8543,0.6050924,0.70174044
+clinc150,instance,0.4,62,1195,0.12860163,0.0
+clinc150,instance,0.4,62,12580,0.4072246,0.6000886

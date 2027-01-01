@@ -1,0 +1,10 @@
+# Archived Kaggle environment. Install PyTorch CUDA separately, see README.
+numpy==2.1.3
+scipy==1.16.3
+pandas==2.3.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+transformers==4.46.3
+safetensors==0.5.3
+tokenizers==0.20.3
+huggingface-hub==0.36.2

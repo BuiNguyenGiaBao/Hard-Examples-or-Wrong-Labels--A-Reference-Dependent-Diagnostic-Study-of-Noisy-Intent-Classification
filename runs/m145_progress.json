@@ -1,0 +1,30 @@
+{
+  "stage": "all",
+  "requested_records": 470,
+  "completed_records": 470,
+  "remaining_records": 0,
+  "total_records": 470,
+  "missing": [],
+  "details_not_attached": [],
+  "diagnostic_missing": [],
+  "parts": [
+    "M145_part_banking77_42_01.zip",
+    "M145_part_banking77_52_01.zip",
+    "M145_part_banking77_62_01.zip",
+    "M145_part_banking77_72_01.zip",
+    "M145_part_banking77_82_01.zip",
+    "M145_part_clinc150_42_01.zip",
+    "M145_part_clinc150_42_02.zip",
+    "M145_part_clinc150_52_01.zip",
+    "M145_part_clinc150_52_02.zip",
+    "M145_part_clinc150_62_01.zip",
+    "M145_part_clinc150_62_02.zip",
+    "M145_part_clinc150_72_01.zip",
+    "M145_part_clinc150_72_02.zip",
+    "M145_part_clinc150_82_01.zip",
+    "M145_part_clinc150_82_02.zip"
+  ],
+  "M1_arms": 290,
+  "M4_maps": 70,
+  "M5_curves": 60
+}

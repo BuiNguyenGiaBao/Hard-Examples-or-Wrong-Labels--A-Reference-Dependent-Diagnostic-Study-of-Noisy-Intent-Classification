@@ -1,0 +1,3 @@
+dataset,noise,rate_pct,mapped_gap_pp,other_gap_pp,CE_minus_T_pp
+banking77,asymmetric,40,14.3812839935,0.303592786249,14.6848767798
+clinc150,asymmetric,40,16.4414798888,0.134736674907,16.5762165637

@@ -1,0 +1,39 @@
+{
+  "model_id": "bert-base-uncased:311f8264e355ac8b8365d4d1157a8bf7cbbaa73ccb5640b46cdca89ca008f740",
+  "precision": "fp16_amp",
+  "batch_size": 16,
+  "eval_batch": 64,
+  "max_length": 128,
+  "optimizer": "AdamW",
+  "lr": 2e-05,
+  "eps": 1e-08,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.06,
+  "clip": 1.0,
+  "devices": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "cpu_test": false,
+  "data": "de595ce3acccea0da24dac1d515fab2c9fca97dfdca3794c6ddf3f19b642606f",
+  "source": {
+    "shared.py": "1abb4a765216aedcfcbde8c34bd4657dfe1b12b364d6337e128b67caf32f2fd6",
+    "train.py": "dbeb4e4676a5d2660005fa0af9df6bab99f729b939a50713055bef082abbcc7f"
+  },
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.46.3",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.6.1",
+    "tokenizers": "0.20.3"
+  },
+  "signature": "704d583c0972171b350ba04ee5afb424c873fe9e9e92fdb376d4eef9282171e1",
+  "stage": "all",
+  "seeds": 5,
+  "pair": false,
+  "maps": 5,
+  "wide": true,
+  "hours": 10.0,
+  "python": "3.13.16",
+  "note": "M1 shares 3 epochs. M4 is evaluated after 3 CE epochs. M5 uses CE and a separate ten-epoch validation protocol."
+}
