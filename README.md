@@ -1,7 +1,7 @@
 # Hard Examples or Wrong Labels?
 ## A Reference-Dependent Diagnostic Study of Noisy Intent Classification
 
-This repository reproduces the five-seed Banking77 and CLINC150 experiments from prepared inputs. The primary entry point uses Python on CPU. It requires no notebook, network access after dependency installation, or pretrained weights. See [Hướng dẫn tiếng Việt](HUONG_DAN.md) and [Experiment guide](docs/PROTOCOL.md).
+This repository reproduces the five-seed Banking77 and CLINC150 experiments from prepared inputs. The primary entry point uses Python on CPU. It requires no notebook, network access after dependency installation, or pretrained weights. See [Experiment guide](docs/PROTOCOL.md).
 
 ### 1. Rebuild the tables and plots
 
